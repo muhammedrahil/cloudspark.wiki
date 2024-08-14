@@ -1,4 +1,3 @@
 # Welcome to the cloudspark !
 
-
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FPython_Package_Index&psig=AOvVaw19-8M6gAghFlKACAN41tjb&ust=1723732923607000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMi1hdjb9IcDFQAAAAAdAAAAABAE)
+![No Image](https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/PyPI_logo.svg/800px-PyPI_logo.svg.png)
